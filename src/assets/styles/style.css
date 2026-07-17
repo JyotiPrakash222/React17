@@ -1,0 +1,113 @@
+.main {
+  @apply w-full bg-black;
+  @apply flex justify-center  py-5 flex-row;
+}
+
+.main-wrapper {
+  @apply w-[430px] min-h-screen mt-5 bg-white;
+  @apply rounded-2xl overflow-hidden;
+}
+.announcement-bar{
+  @apply w-full;
+  @apply bg-(--color-primary);
+  @apply text-(--color-black);
+  @apply text-center;
+  @apply py-[16px];
+  @apply text-xs;
+  @apply font-[700];
+}
+/* ============================ */
+/* Header */
+/* ============================ */
+.header{
+  @apply w-full;
+  @apply flex justify-between items-center;
+  @apply px-5 py-3;
+  @apply bg-(--color-light);
+}
+.icon > img {
+  @apply w-[120px] h-auto object-cover;
+}
+.header-left{
+  @apply w-[55px];
+}
+.header-right{
+  @apply w-[55px];
+  @apply flex flex-row gap-3; 
+}
+
+
+/* ============================ */
+/* Banner and ticker */
+/* ============================ */
+
+.hero{
+  @apply relative w-full min-h-[230px];
+}
+.hero-img{
+  @apply absolute top-0 left-0;
+  @apply w-full h-full;
+  @apply object-cover object-top;
+}
+.hero-btn{
+  @apply absolute bottom-5 left-1/2;
+  @apply -translate-x-1/2;
+  @apply px-5 py-2;
+  @apply bg-(--color-light)/40;
+  @apply text-(--color-black);
+  @apply text-[16px] font-[700];
+  @apply rounded-full;
+  box-shadow: inset 0px 0px 4px 1px rgb(73 53 53 / 26%);
+}
+
+.service-ticker{
+  @apply w-full;
+
+}
+.ticker {
+  @apply flex items-center overflow-hidden whitespace-nowrap bg-[var(--color-light)] py-2;
+}
+
+.ticker-track {
+  @apply flex items-center w-max;
+  animation: ticker 22s linear infinite;
+}
+
+.ticker-item {
+  @apply text-[16px]  text-[var(--color-black)] uppercase;
+  padding-inline: 3rem;
+  flex-shrink: 0;
+}
+
+.ticker-item span {
+  @apply font-bold;
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+.main-banner{
+  img{
+    @apply w-full h-auto object-cover;
+  }
+}
+.main-banner{
+  @apply relative;
+}
+.overlay-text {
+  @apply absolute;
+  @apply left-[6%] bottom-[6%];
+  @apply text-white;
+  h2{
+    @apply text-[32px] font-bold mb-[6px];
+  }
+  .shop-now-btn{
+    @apply text-[14px];
+  }
+}
