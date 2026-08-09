@@ -1,24 +1,11 @@
-import React from "react";
-import s1 from "../assets/images/s1.webp";
-import s2 from "../assets/images/s2.webp";
+import { useContext } from "react";
 import ProductCard from "./ProductCard";
+import React, { ProductContext } from "../context/ProductContext.jsx";
+
 function BestSellers() {
-  const items = [
-    {
-      id: 1,
-      img: s1,
-      name: "TANA",
-      subname: "All Black",
-      price: 5000,
-    },
-    {
-      id: 2,
-      img: s2,
-      name: "OBA",
-      subname: "TRIGIS",
-      price: 5000,
-    },
-  ];
+  // Access product data from context
+  const { items } = useContext(ProductContext);
+
   return (
     <div>
       <div className="best-sellers custom-section">

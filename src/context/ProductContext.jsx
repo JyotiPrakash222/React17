@@ -1,10 +1,18 @@
-import React from 'react'
-import s1 from "../assets/images/s1.webp";
-import s2 from "../assets/images/s2.webp";
-function ProductContext() {
-  return (
-    <div>ProductContext</div>
-  )
-}
+import React, { createContext } from "react";
 
-export default ProductContext
+
+import {items} from "../data/product.js";
+// Create context
+export const ProductContext = createContext();
+
+// Create provider
+export default function ProductProvider({ children }) {
+
+
+
+  return (
+    <ProductContext.Provider value={{ items }}>
+      {children}
+    </ProductContext.Provider>
+  );
+}

@@ -1,7 +1,7 @@
 import React from "react";
 import { ShoppingBag } from "lucide-react";
 export default function ProductCard({ item }) {
-    console.log(item);
+
   return (
     <div>
         <div className="product" >
