@@ -1,10 +1,11 @@
 import React from "react";
-import logo from "../assets/images/mlr.png";
+import logo from "@/assets/images/mlr.png";
 import { Search, ShoppingCart } from "lucide-react";
 function Header() {
   return (
     <>
-      <div className="announcement-bar">
+  <div className="header-main">
+        <div className="announcement-bar">
         <h3>BUY 1, GET 1 FREE ON ALL GLASSES!</h3>
       </div>
       <header className="header">
@@ -61,6 +62,7 @@ function Header() {
             </button>
         </div>
       </header>
+  </div>
     </>
   );
 }

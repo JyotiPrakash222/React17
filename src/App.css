@@ -2,6 +2,68 @@
 
 @import "tailwindcss";
 @import "assets/styles/style.css";
+
+@theme {
+  --font-helvetica: "Helvetica", sans-serif;
+}
+
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("./assets/fonts/helvetica-light-587ebe5a59211.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("./assets/fonts/Helvetica.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("./assets/fonts/Helvetica-Oblique.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("./assets/fonts/Helvetica-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("./assets/fonts/Helvetica-BoldOblique.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Compressed";
+  src: url("./assets/fonts/helvetica-compressed-5871d14b6903a.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Rounded";
+  src: url("./assets/fonts/helvetica-rounded-bold-5871d05ead8de.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ============================================
    ROOT VARIABLES
 ============================================ */
@@ -154,4 +216,16 @@ h1,h2,h3,h4,h5,h6{
   font-weight:700;
   line-height:1.1;
 
+}
+.section-title{
+   @apply text-[24px] font-helvetica tracking-tighter font-bold mb-3;
+   @apply text-(--color-black);
+   span{
+    @apply italic;
+    @apply text-(--color-primary);
+    @apply inline-block ml-2;
+   }
+}
+.custom-section{
+  @apply py-7;
 }

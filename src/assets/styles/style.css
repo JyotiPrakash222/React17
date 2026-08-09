@@ -4,7 +4,7 @@
 }
 
 .main-wrapper {
-  @apply w-[430px] min-h-screen mt-5 bg-white;
+  @apply w-[430px] bg-white;
   @apply rounded-2xl overflow-hidden;
 }
 .announcement-bar{
@@ -19,6 +19,10 @@
 /* ============================ */
 /* Header */
 /* ============================ */
+.header-main{
+  @apply fixed w-[430px] top-0;
+  @apply z-50;
+}
 .header{
   @apply w-full;
   @apply flex justify-between items-center;
@@ -42,7 +46,7 @@
 /* ============================ */
 
 .hero{
-  @apply relative w-full min-h-[230px];
+  @apply relative w-full mt-[70px] min-h-[230px] ;
 }
 .hero-img{
   @apply absolute top-0 left-0;
@@ -62,7 +66,7 @@
 
 .service-ticker{
   @apply w-full;
-
+  
 }
 .ticker {
   @apply flex items-center overflow-hidden whitespace-nowrap bg-[var(--color-light)] py-2;
@@ -87,7 +91,7 @@
   from {
     transform: translateX(0);
   }
-
+  
   to {
     transform: translateX(-50%);
   }
@@ -104,10 +108,59 @@
   @apply absolute;
   @apply left-[6%] bottom-[6%];
   @apply text-white;
-  h2{
-    @apply text-[32px] font-bold mb-[6px];
-  }
-  .shop-now-btn{
-    @apply text-[14px];
-  }
 }
+
+.overlay-text h2 {
+  @apply text-[32px] font-helvetica tracking-tighter font-bold mb-[6px];
+}
+
+.overlay-text .shop-now-btn {
+  @apply text-[14px];
+}
+
+
+/* ============================ */
+/* Best sellers */
+/* ============================ */
+
+.content-section{
+  @apply bg-(--color-light);
+  @apply px-5;
+}
+.products-wrapper {
+  @apply grid grid-cols-2 gap-3;
+}
+.product{
+  @apply flex flex-col gap-4 h-[240px] gap-1 justify-between;
+  @apply bg-white pb-4 pt-[6px];
+}
+.pdt-image{
+@apply w-full h-[89px];
+}
+.info{
+  @apply grid grid-cols-2 items-center px-[14px];
+    
+  }
+  .pdt-name{
+    @apply text-[16px] text-(--color-back);
+    span{
+      @apply font-[300];
+      @apply inline-block mt-1;
+    }
+    
+  }
+  .pdt-price{
+    @apply text-[16px] font-[300];
+    @apply text-right;
+    span{
+      @apply inline-block mt-1;
+    }
+  }
+
+  .add-to-card{
+    @apply w-full bg-transparent px-[14px];
+    button{
+      @apply bg-(--color-light) block ml-auto;
+      @apply p-2 rounded-full;
+    }
+  }
