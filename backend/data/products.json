@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "name": "TANA",
+    "category": "All Black",
+    "price": 5000,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "OBA",
+    "category": "TRIGIS",
+    "price": 5000,
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "NOVA",
+    "category": "Classic Brown",
+    "price": 5500,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "LUNA",
+    "category": "Matte Black",
+    "price": 4500,
+    "rating": 4.6
+  }
+
+]
